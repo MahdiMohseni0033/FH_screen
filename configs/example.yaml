@@ -1,0 +1,13 @@
+population:
+  initial_population_per_age: 4
+  burn_in_years: 30
+  total_simulation_years: 40
+  random_seed: 7
+fertility:
+  stabilised_tpfr_after_year: 20
+fh:
+  seeding_prevalence: 0.05
+screening:
+  screening_start_year: 30
+  screening_duration_years: 5
+  cascade_degree: 3
